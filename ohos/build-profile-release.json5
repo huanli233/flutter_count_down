@@ -1,0 +1,53 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "D:/Files/harmony_sign.p12",
+          "storePassword": "00000019C1EA48F967936C1B1A23E1DC9C632BA210D77A059CC973AA178F6FEBB9B2978C533EC113B7",
+          "keyAlias": "key0",
+          "keyPassword": "000000198F5EF0D9CE9BF9F8374BB78B750C9F64EB697FD930C4523F70A75256F96A1F42DCE6C069D4",
+          "signAlg": "SHA256withECDSA",
+          "profile": "D:/Files/CountDownRelease.p7b",
+          "certpath": "D:/Files/release_harmony.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "5.1.0(18)",
+        "runtimeOS": "HarmonyOS",
+        "targetSdkVersion": "6.0.0(20)"
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "profile"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
